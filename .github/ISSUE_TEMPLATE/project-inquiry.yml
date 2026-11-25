@@ -1,0 +1,33 @@
+name: Project inquiry
+description: Ask about a project, request access, or propose a collaboration.
+title: "[Project inquiry] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This inquiry is public. Share the project name and a short description of what you’d like to discuss. Keep personal contact details and private files out of the issue.
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+      description: Use the project name from the catalog.
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Inquiry topic
+      options:
+        - Source code access
+        - Architecture diagrams or design details
+        - Collaboration idea
+        - Other project question
+    validations:
+      required: true
+  - type: textarea
+    id: inquiry
+    attributes:
+      label: What would you like to discuss?
+      description: A brief overview is enough for the owner to respond.
+    validations:
+      required: true
