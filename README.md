@@ -22,3 +22,7 @@ Personal engineering projects by Yatish Shah for learning, study, and collaborat
 | Embedded Intelligence | Personal portfolio site for publishing engineering projects and learning notes. |
 
 Have an idea or improvement to share? Use the project inquiry link above to start a conversation.
+
+## Website
+
+The public website is published from `main:/docs`. Edit the static site through Git. The interactive dashboard uses synthetic telemetry. Contact requests collect evaluation details for manual review.

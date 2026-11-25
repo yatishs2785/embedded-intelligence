@@ -5,6 +5,19 @@
   const status = document.getElementById("idc-state");
   const detail = document.getElementById("idc-detail");
   let timer;
+  let telemetryClock;
+  let ticks = 0;
+  const readings = ["speed", "coolant", "voltage", "dtc"].map(id => document.getElementById(id));
+
+  function updateTelemetry() {
+    const stage = demo.dataset.stage;
+    if (stage === "captured") return;
+    const warning = stage === "warning";
+    const values = [`${48 + ticks % 13} km/h`, `${warning ? 108 + ticks % 3 : 87 + ticks % 4} °C`,
+      `${(13.7 + (ticks % 4) / 10).toFixed(1)} V`, warning ? "P0217" : "None"];
+    readings.forEach((node, i) => { node.textContent = values[i]; });
+    ticks++;
+  }
 
   const stages = {
     driving: {
@@ -28,7 +41,7 @@
     captured: {
       signal: "Saved",
       status: "Evidence captured",
-      detail: "The simulated event is saved for engineering review.",
+      detail: "Freeze-frame held for this browser demo.",
       action: "Replay scenario"
     }
   };
@@ -47,15 +60,20 @@
     switch (demo.dataset.stage) {
       case "ready":
       case "captured":
+        ticks = 0;
         show("driving");
+        updateTelemetry();
+        telemetryClock = window.setInterval(updateTelemetry, 400);
         timer = window.setTimeout(() => {
           show("warning");
+          updateTelemetry();
           timer = window.setTimeout(() => show("cleared"), 4200);
         }, 950);
         break;
       case "warning":
       case "cleared":
         window.clearTimeout(timer);
+        window.clearInterval(telemetryClock);
         show("captured");
         break;
     }

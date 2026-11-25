@@ -2,65 +2,26 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
 <meta name="description" content="Embedded Intelligence brings together independent projects in embedded systems, automotive software and applied AI.">
 <title>Embedded Intelligence</title>
-<style>
-:root{--bg:#081322;--panel:#12243a;--ink:#f2f6ff;--muted:#b1c2d8;--accent:#57e2ca;--border:#31465f}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ffcf7d;outline-offset:3px}.wrap{max-width:1120px;margin:auto;padding:0 24px}header{position:sticky;top:0;z-index:5;background:#091626f4;border-bottom:1px solid var(--border);backdrop-filter:blur(15px)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:70px}.logo{font-size:15px;font-weight:850;letter-spacing:.08em;color:#fff}.logo span{color:var(--accent)}nav{display:flex;flex-wrap:wrap;gap:17px}nav a{font-size:14px;color:var(--muted)}nav a:hover{color:white}.hero{padding:105px 0 100px;background:radial-gradient(ellipse at 85% 10%,#154066,transparent 60%),radial-gradient(ellipse at 5% 95%,#10444c,transparent 60%)}.eyebrow,.label{color:var(--accent);text-transform:uppercase;letter-spacing:.13em;font-size:12px;font-weight:750}h1{font-size:clamp(40px,6vw,76px);line-height:1.1;letter-spacing:-.05em;margin:18px 0;max-width:850px}h1 span{color:var(--accent)}h2{font-size:clamp(28px,3.8vw,40px);line-height:1.2;letter-spacing:-.03em;margin:10px 0 16px}h3{font-size:20px;margin:5px 0 10px}.lead{font-size:19px;color:#d1dfed;max-width:770px}.muted,.section-copy{color:var(--muted)}.section-copy{max-width:800px;margin-bottom:28px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 20px;background:var(--accent);color:#061e26;border-radius:8px;font-weight:800;border:1px solid var(--accent)}.btn.alt{background:transparent;color:var(--accent)}.btn:hover{text-decoration:none;filter:brightness(1.12)}section{padding:75px 0;border-top:1px solid #22364b}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card{border:1px solid var(--border);border-radius:14px;background:linear-gradient(140deg,var(--panel),#0d1b2e);padding:24px;min-width:0}.card p{color:var(--muted);margin-top:7px}.chip{display:inline-block;margin:3px 5px 4px 0;padding:3px 10px;color:#a2f6e5;background:#1b4050;border-radius:40px;font-size:12px}.tags{margin-top:23px}.filter{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:20px}.filter button{color:#c3d8e8;background:#16304a;padding:7px 13px;border:1px solid #41617a;border-radius:30px;cursor:pointer}.filter button[aria-pressed=true]{color:#092128;background:var(--accent);border-color:var(--accent)}#search{width:100%;max-width:440px;padding:12px 14px;border:1px solid #50667a;border-radius:8px;background:#12283d;color:white;margin-bottom:19px}.article{cursor:pointer;color:inherit;text-align:left;width:100%}.article:hover{border-color:var(--accent)}#reader{margin-top:20px;padding:25px;border:1px solid var(--border);border-radius:13px;background:#13283c}#reader[hidden]{display:none}#reader button{float:right;background:#274157;border:1px solid #517188;color:white;padding:6px 12px;border-radius:6px;cursor:pointer}.contact{display:flex;gap:15px;flex-wrap:wrap}.contact a{border:1px solid #49647c;padding:10px 17px;border-radius:8px}.note{border-left:3px solid #ecc177;background:#342c22;color:#f2dab2;padding:14px 18px;border-radius:4px}footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px;padding:28px 0}@media(max-width:770px){header .wrap{align-items:flex-start;flex-direction:column;padding-top:14px;padding-bottom:14px}nav{gap:10px}.hero{padding:65px 0}.grid,.grid.two{grid-template-columns:1fr}section{padding:55px 0}}
-</style>
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="projects.css?v=2">
 <link rel="stylesheet" href="contact.css?v=3">
 <link rel="stylesheet" href="flagship.css">
-<script src="contact.js?v=2" defer></script>
-<script src="flagship.js" defer></script>
-<link rel="stylesheet" href="site-appearance.css">
-<link rel="stylesheet" href="home.css?v=2">
-<script type="module" src="site-appearance.js"></script>
+<script src="contact.js?v=3" defer></script>
+<script src="flagship.js?v=2" defer></script>
+<link rel="stylesheet" href="portfolio.css">
+<script src="insights.js" defer></script>
+<script src="portfolio.js" defer></script>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="#home">Embedded Intelligence</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#autosar-comparison">AUTOSAR</a><a href="#certifications">Certifications</a><a href="#research">Research</a><a href="#insights">Insights</a><a href="#collaborate">Collaborate</a><a href="#contact">Contact</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#home">Embedded Intelligence</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#autosar-comparison">AUTOSAR</a><a href="#insights">Insights</a><a href="#contact">Contact</a><a class="profile-toggle" href="#about" id="profile-toggle">Architect Profile</a></nav></div></header>
 <main>
-<div class="hero home-hero" id="home">
-  <div class="wrap home-wrap">
-    <div class="home-banner">
-      <div class="home-art" aria-hidden="true">
-        <img src="assets/embedded-gateway.webp" width="1440" height="960" alt="" fetchpriority="high">
-      </div>
-      <div class="home-intro">
-        <h1>Embedded<br><span>Software Architect</span></h1>
-        <p class="home-experience">16+ years of experience</p>
-        <p class="home-summary">I build firmware and connected systems for automotive and IoT, from microcontrollers to Linux and QNX.</p>
-        <div class="home-actions">
-          <a class="btn" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="btn alt" href="#collaborate">Collaborate on research</a>
-        </div>
-      </div>
-    </div>
-    <ul class="home-skills" aria-label="Areas of expertise">
-      <li>Embedded C</li>
-      <li>Modern C++</li>
-      <li>Python</li>
-      <li>Microcontroller</li>
-      <li>Firmware</li>
-      <li>Automotive &amp; Telematics</li>
-      <li>Linux / QNX</li>
-      <li>Ethernet</li>
-      <li>IoT &amp; Cloud</li>
-      <li>AI Skills &amp; Prompt Engineer</li>
-      <li>AUTOSAR</li>
-    </ul>
-  </div>
-</div>
-<aside class="wrap site-purpose" aria-labelledby="site-purpose-title">
-  <div class="purpose-note">
-    <h2 id="site-purpose-title">Learning and Collaboration</h2>
-    <p>I created this website for learning, study, and collaboration. Every project reflects my own ideas and engineering experience. This website and its projects are for non-commercial use only. Commercial use and commercial training are excluded.</p>
-    <p>Have a creative idea or an improvement? <a href="#contact">Share it through the contact form.</a></p>
-  </div>
-</aside>
-<section id="about"><div class="wrap"><div class="eyebrow">01 / About</div><h2>Architecture grounded in engineering</h2><p class="section-copy">My interests combine dependable embedded engineering with open research in connected mobility, secure systems, intelligent edge devices and AI-assisted development.</p><div class="grid"><div class="card"><div class="label">Embedded</div><h3>Firmware & platforms</h3><p>Modern C++, Embedded C, Linux, QNX, RTOS, concurrency, IPC, hardware interfaces, unit testing and modular design.</p></div><div class="card"><div class="label">Connected mobility</div><h3>Automotive & IoT</h3><p>CAN/CAN-FD, Ethernet, SOA, Protobuf, MQTT, gateways, telematics, provisioning and OTA architectures.</p></div><div class="card"><div class="label">Emerging systems</div><h3>AI & security</h3><p>AI application integration, edge intelligence, automotive cybersecurity and security-conscious connected architecture.</p></div></div></div></section>
+<div class="wrap compact-banner" id="home"><h1>Embedded Intelligence <span>— Automotive &amp; Edge AI Systems</span></h1></div>
 <section id="projects">
   <div class="wrap">
-    <h2>Engineering projects</h2>
+    <p class="label">01 / Projects</p><h2>Flagship Engineering Projects</h2>
 
     <article class="card flagship" id="adaptive-idc" aria-labelledby="adaptive-idc-title">
       <div class="flagship-lead">
@@ -76,7 +37,10 @@
             <h4>Simulated drive</h4>
             <span class="dashboard-signal" id="idc-signal" aria-hidden="true">Ready</span>
           </div>
-          <div class="dashboard-panel">
+          <div class="telemetry" aria-label="Simulated telemetry">
+<div>Vehicle speed<strong id="speed">0 km/h</strong></div><div>Coolant temp<strong id="coolant">88 °C</strong></div><div>Battery voltage<strong id="voltage">12.6 V</strong></div><div>Active DTC<strong id="dtc">None</strong></div></div>
+<div class="buffer-timeline" aria-label="Conceptual diagnostic window"><span>Pre-trigger buffer</span><b>Trigger</b><span>Post-trigger window</span></div>
+<div class="dashboard-panel">
             <div class="dashboard-gauge" aria-hidden="true">
               <span class="dashboard-needle"></span>
               <span class="dashboard-hub"></span>
@@ -113,7 +77,8 @@
         <p>Want to see how the capture works and how the AI workflow checks it?</p>
         <a class="btn" href="#contact" id="idc-walkthrough" data-project="Adaptive AUTOSAR IDC + AI DevFlow">Request a project walkthrough</a>
       </div>
-    </article>
+    <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewBox="0 0 360 196" role="img" aria-label="Adaptive AUTOSAR IDC + AI DevFlow high-level overview: Simulated drive — A transient fault appears; Driver logs the event — Review a diagnostic snapshot; Engineering review — Evaluate evidence and test results"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Simulated drive</text><text x="15" y="42" class="flow-detail">A transient fault appears</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Driver logs the event</text><text x="15" y="112" class="flow-detail">Review a diagnostic snapshot</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Engineering review</text><text x="15" y="182" class="flow-detail">Evaluate evidence and test results</text></svg></details><a class="btn alt" href="#contact" data-access-project="Adaptive AUTOSAR IDC + AI DevFlow">Request Source Access</a></div>
+</article>
 
     <article class="card featured-project" id="driveduty" aria-labelledby="driveduty-title">
       <div class="feature-heading">
@@ -130,40 +95,7 @@
         <li class="chip">MQTT / TLS</li><li class="chip">AWS IoT Core</li><li class="chip">GoogleTest</li>
       </ul>
 
-      <figure class="architecture">
-        <figcaption>System architecture</figcaption>
-        <div class="architecture-body">
-          <div class="diagram-group">
-            <h4>Vehicle uplink</h4>
-            <ol class="diagram-chain">
-              <li><strong>Vehicle simulator</strong><span>Python trip summaries</span></li>
-              <li><strong>SignalBridge</strong><span>C++ middleware · SOME/IP over UDP/IP</span></li>
-              <li><strong>DutyCore</strong><span>C++ application · Rules and SQLite outbox</span></li>
-              <li><strong>LinkNode</strong><span>Python telematics · JSON serialization</span></li>
-            </ol>
-          </div>
-          <div class="diagram-bridge">
-            <span aria-hidden="true">↓</span>
-            <span>MQTT QoS 1 over TLS and TCP/IP</span>
-          </div>
-          <div class="diagram-group diagram-cloud">
-            <h4>Endpoint and return paths</h4>
-            <div class="endpoint-node">
-              <strong>AWS IoT Core</strong><span>X.509 mutual TLS. The local demo uses a TLS MQTT broker.</span>
-            </div>
-            <div class="diagram-branches">
-              <div>
-                <h5>Return to the vehicle</h5>
-                <p>MQTT acknowledgment → LinkNode → SOME/IP acknowledgment → DutyCore outbox.</p>
-              </div>
-              <div>
-                <h5>Notify the customer</h5>
-                <p>IoT topic rule → Lambda and DynamoDB → Amazon SES email or an Asterisk SIP voice call.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </figure>
+
 
       <div class="feature-notes">
         <div>
@@ -180,7 +112,8 @@
           <p>GoogleTest and Python tests cover the local services and cloud request logic. Live AWS email and SIP delivery require a configured deployment. Protobuf and application-level messages from the cloud to the vehicle are proposed extensions.</p>
         </div>
       </div>
-    </article>
+    <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewBox="0 0 360 266" role="img" aria-label="DriveDuty high-level overview: Vehicle simulator — Trip summaries; Vehicle edge services — SOME/IP over UDP/IP; Telematics uplink — MQTT over TLS; Cloud or local broker — Maintenance advisory delivery"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Vehicle simulator</text><text x="15" y="42" class="flow-detail">Trip summaries</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Vehicle edge services</text><text x="15" y="112" class="flow-detail">SOME/IP over UDP/IP</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Telematics uplink</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"/><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"/><text x="15" y="233">Cloud or local broker</text><text x="15" y="252" class="flow-detail">Maintenance advisory delivery</text></svg></details><a class="btn alt" href="#contact" data-access-project="DriveDuty">Request Source Access</a></div>
+</article>
 
     <article class="card featured-project" id="fleetsentinel" aria-labelledby="fleetsentinel-title">
       <div class="feature-heading">
@@ -197,36 +130,7 @@
         <li class="chip">Azure IoT Hub simulation</li><li class="chip">Signed A/B OTA</li>
       </ul>
 
-      <figure class="architecture">
-        <figcaption>System architecture</figcaption>
-        <div class="architecture-body">
-          <div class="diagram-group">
-            <h4>Device uplink</h4>
-            <ol class="diagram-chain">
-              <li><strong>Sensor inputs</strong><span>BMP280 over I²C · MCP3008 over SPI</span></li>
-              <li><strong>STM32 drivers</strong><span>MCAL-style interface and sensor conversion</span></li>
-              <li><strong>Monitor application</strong><span>RTE-style handoff · Qualify and clear alerts</span></li>
-              <li><strong>Device transport</strong><span>Host device model or STM32 UART gateway</span></li>
-            </ol>
-          </div>
-          <div class="diagram-bridge">
-            <span aria-hidden="true">↓</span><span>Telemetry and version reports over MQTT/TLS</span>
-          </div>
-          <div class="diagram-group diagram-cloud">
-            <h4>Simulated Azure IoT Hub</h4>
-            <div class="diagram-branches fleet-branches">
-              <div>
-                <h5>Service-center notification</h5>
-                <p>Cloud action rules → deduplicated ticket → local service center over HTTPS.</p>
-              </div>
-              <div>
-                <h5>Firmware update back to the device</h5>
-                <p>Desired twin update over MQTT → signed image over HTTPS → inactive slot → confirm or roll back.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </figure>
+
 
       <div class="feature-notes">
         <div>
@@ -242,14 +146,16 @@
           <p>Thirteen tests passed, and the STM32F401RE firmware cross-compiled. The three-device cloud and OTA flow was tested locally. Physical-board testing remains pending.</p>
         </div>
       </div>
-    </article>
+    <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewBox="0 0 360 266" role="img" aria-label="FleetSentinel high-level overview: STM32 sensor node — I²C and SPI; Firmware monitoring — Filter readings and raise alerts; Fleet transport — MQTT over TLS; Simulated IoT hub — Service alerts and signed updates"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">STM32 sensor node</text><text x="15" y="42" class="flow-detail">I²C and SPI</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Firmware monitoring</text><text x="15" y="112" class="flow-detail">Filter readings and raise alerts</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Fleet transport</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"/><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"/><text x="15" y="233">Simulated IoT hub</text><text x="15" y="252" class="flow-detail">Service alerts and signed updates</text></svg></details><a class="btn alt" href="#contact" data-access-project="FleetSentinel">Request Source Access</a></div>
+</article>
 
     <h3 class="other-projects-title">Other projects</h3>
     <div class="grid two project-repositories">
       <article class="card">
         <h4>lwdb-embedded</h4>
         <p>A lightweight, modular C++ database library with a SQL-like interface for embedded and edge devices.</p>
-      </article>
+      <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewBox="0 0 360 196" role="img" aria-label="LWDB Embedded high-level overview: Embedded application — Requests data operations; C++ library — SQL-like interface; Local storage — Embedded data persistence"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Embedded application</text><text x="15" y="42" class="flow-detail">Requests data operations</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">C++ library</text><text x="15" y="112" class="flow-detail">SQL-like interface</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Local storage</text><text x="15" y="182" class="flow-detail">Embedded data persistence</text></svg></details><a class="btn alt" href="#contact" data-access-project="LWDB Embedded">Request Source Access</a></div>
+</article>
       <article class="card">
         <h4>STM32 RFID Reader Demo</h4>
         <p>Bare-metal Embedded C firmware that reads ISO/IEC 14443 Type A tag UIDs through an MFRC522 over SPI and reports them over UART.</p>
@@ -268,31 +174,17 @@
 
 <section id="autosar-comparison">
   <div class="wrap">
-    <h2>AUTOSAR Classic vs. Adaptive</h2>
+    <p class="label">02 / AUTOSAR</p><h2>AUTOSAR Classic vs. Adaptive</h2>
     <p class="section-copy">Classic gives microcontroller ECUs a configured execution model for functions that must meet tight deadlines. Adaptive gives higher-performance computers a service-oriented runtime for applications that run as processes and evolve through software deployments.</p>
 
     <div class="stack-comparison" aria-label="Side-by-side AUTOSAR architecture diagrams">
       <figure class="card stack-diagram classic-stack">
         <figcaption>Classic Platform <span>Microcontroller ECU</span></figcaption>
-        <ol class="stack-layers" aria-label="Classic software layers, top to bottom">
-          <li><strong>Application SWCs</strong><span>Runnables such as a periodic sensor or actuator function</span></li>
-          <li><strong>Generated RTE</strong><span>Connects software-component ports and integrates runnable activation</span></li>
-          <li><strong>BSW services</strong><span>AUTOSAR OS, communication, diagnostics and nonvolatile memory</span></li>
-          <li><strong>BSW hardware abstraction</strong><span>ECU Abstraction and MCAL peripheral drivers</span></li>
-          <li><strong>Microcontroller hardware</strong><span>Timers, ADC, GPIO, CAN controllers and other peripherals</span></li>
-        </ol>
-        <p class="stack-direction">↑ Read both stacks from the hardware up to the application.</p>
+        <svg class="flow-svg" viewBox="0 0 360 266" role="img" aria-label="Application SWCs architecture: Application SWCs — Runnables; Generated RTE — Component ports; Basic software — Services, ECU abstraction and MCAL; Microcontroller — Timers, ADC and CAN"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Application SWCs</text><text x="15" y="42" class="flow-detail">Runnables</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Generated RTE</text><text x="15" y="112" class="flow-detail">Component ports</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Basic software</text><text x="15" y="182" class="flow-detail">Services, ECU abstraction and MCAL</text><path d="M180 193v13m-4 -4 4 4 4 -4"/><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"/><text x="15" y="233">Microcontroller</text><text x="15" y="252" class="flow-detail">Timers, ADC and CAN</text></svg>
       </figure>
       <figure class="card stack-diagram adaptive-stack">
         <figcaption>Adaptive Platform <span>Microprocessor or SoC</span></figcaption>
-        <ol class="stack-layers" aria-label="Adaptive software layers, top to bottom">
-          <li><strong>Adaptive applications</strong><span>C++ executables running as managed processes</span></li>
-          <li><strong>ARA interfaces</strong><span>Application-facing APIs such as <code>ara::com</code> and <code>ara::exec</code></span></li>
-          <li><strong>Platform functional clusters</strong><span>Communication, Execution Management, health, persistence and update management</span></li>
-          <li><strong>POSIX operating system</strong><span>Process scheduling, memory and networking services</span></li>
-          <li><strong>Compute hardware</strong><span>Multicore microprocessor or system on chip</span></li>
-        </ol>
-        <p class="stack-direction">↑ Architecture layers shown at a functional level.</p>
+        <svg class="flow-svg" viewBox="0 0 360 336" role="img" aria-label="Adaptive applications architecture: Adaptive applications — Managed C++ processes; ARA interfaces — ara::com and ara::exec; Platform services — Lifecycle, health and persistence; POSIX OS — Scheduling, memory and networking; Compute hardware — Multicore SoC"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Adaptive applications</text><text x="15" y="42" class="flow-detail">Managed C++ processes</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">ARA interfaces</text><text x="15" y="112" class="flow-detail">ara::com and ara::exec</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Platform services</text><text x="15" y="182" class="flow-detail">Lifecycle, health and persistence</text><path d="M180 193v13m-4 -4 4 4 4 -4"/><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"/><text x="15" y="233">POSIX OS</text><text x="15" y="252" class="flow-detail">Scheduling, memory and networking</text><path d="M180 263v13m-4 -4 4 4 4 -4"/><rect x="2" y="282" width="356" height="50" rx="8" class="step-0"/><text x="15" y="303">Compute hardware</text><text x="15" y="322" class="flow-detail">Multicore SoC</text></svg>
       </figure>
     </div>
 
@@ -324,22 +216,16 @@
     <figure class="architecture autosar-gateway">
       <figcaption>How both platforms work in one vehicle</figcaption>
       <div class="architecture-body diagram-group">
-        <ol class="diagram-chain gateway-chain">
-          <li><strong>Classic ECU</strong><span>Samples a sensor and publishes a configured CAN FD signal.</span></li>
-          <li><strong>Vehicle gateway</strong><span>Maps signal data to a service on Automotive Ethernet.</span></li>
-          <li><strong>Adaptive application</strong><span>Discovers and consumes the service, for example through SOME/IP.</span></li>
-        </ol>
+        <svg class="flow-svg" viewBox="0 0 360 196" role="img" aria-label="Classic ECU architecture: Classic ECU — CAN-FD signals; Vehicle gateway — Automotive Ethernet; Adaptive application — SOME/IP service"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">Classic ECU</text><text x="15" y="42" class="flow-detail">CAN-FD signals</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Vehicle gateway</text><text x="15" y="112" class="flow-detail">Automotive Ethernet</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Adaptive application</text><text x="15" y="182" class="flow-detail">SOME/IP service</text></svg>
       </div>
     </figure>
     <p class="autosar-sources">References <a href="https://www.autosar.org/standards/classic-platform/">AUTOSAR Classic Platform</a> · <a href="https://www.autosar.org/standards/adaptive-platform/">AUTOSAR Adaptive Platform</a></p>
   </div>
 </section>
 
-<section id="certifications">
-  <div class="wrap">
-    <h2>AI course certificates</h2>
-    <p class="section-copy">Certificate verification links on Skilljar.</p>
-    <ul class="grid certificate-list">
+<section id="insights"><div class="wrap"><div class="eyebrow">03 / Insights</div><h2>Engineering notes & perspectives</h2><p class="section-copy">Searchable practical primers across embedded systems, automotive, AI, IoT and cybersecurity.</p><input id="search" aria-label="Search technology articles" type="search" placeholder="Search articles: OTA, MQTT, AI..."><div class="filter" id="filters" aria-label="Article categories"></div><div class="grid" id="articles"></div><div id="reader" hidden aria-live="polite"></div></div></section>
+<section id="about"><div class="wrap"><div class="eyebrow">04 / Profile</div><h2>Software Architect Profile</h2><p class="section-copy">With 16+ years in automotive and embedded systems, my work combines dependable embedded engineering with open research in connected mobility, secure systems, intelligent edge devices and AI-assisted development.</p><div class="grid"><div class="card"><div class="label">Embedded</div><h3>Firmware & platforms</h3><p>Modern C++, Embedded C, Linux, QNX, RTOS, concurrency, IPC, hardware interfaces, unit testing and modular design.</p></div><div class="card"><div class="label">Connected mobility</div><h3>Automotive & IoT</h3><p>CAN/CAN-FD, Ethernet, SOA, Protobuf, MQTT, gateways, telematics, provisioning and OTA architectures.</p></div><div class="card"><div class="label">Emerging systems</div><h3>AI & security</h3><p>AI application integration, edge intelligence, automotive cybersecurity and security-conscious connected architecture.</p></div></div></div></section>
+<dialog id="profile-drawer" aria-labelledby="drawer-title"><form method="dialog"><button class="btn alt">Close</button></form><h2 id="drawer-title">Software Architect Profile</h2><p>16+ years in automotive and embedded systems.</p><p>Embedded C and modern C++, firmware, Linux and QNX, AUTOSAR, connected vehicles, IoT and AI-assisted engineering.</p><h3>AI course certificates</h3><ul class="grid certificate-list">
       <li class="card">
         <h3>AI Fluency: Framework &amp; Foundations</h3>
         <a href="https://verify.skilljar.com/c/xujnw84qkpxa" aria-label="View certificate for AI Fluency: Framework &amp; Foundations">View certificate <span aria-hidden="true">↗</span></a>
@@ -372,42 +258,20 @@
         <h3>Claude 101</h3>
         <a href="https://verify.skilljar.com/c/knhbgiwwb7ig" aria-label="View certificate for Claude 101">View certificate <span aria-hidden="true">↗</span></a>
       </li>
-    </ul>
-  </div>
-</section>
-
-<section id="research"><div class="wrap"><div class="eyebrow">03 / Research</div><h2>Research & publications</h2><p class="section-copy">A growing space for reproducible experiments and documented findings.</p><div class="grid two"><div class="card"><div class="label">Research agenda</div><h3>Software-defined vehicles</h3><p>Service architecture, Adaptive AUTOSAR, vehicle event detection and cloud integration.</p></div><div class="card"><div class="label">Research agenda</div><h3>AI for embedded workflows</h3><p>Practical AI-supported engineering, documentation, validation and quality assurance.</p></div><div class="card"><div class="label">Publications</div><h3>Research papers</h3><p>Verified papers, preprints and technical reports will be added with publication links.</p></div></div></div></section>
-<section id="insights"><div class="wrap"><div class="eyebrow">04 / Technology insights</div><h2>Engineering notes & perspectives</h2><p class="section-copy">Searchable practical primers across embedded systems, automotive, AI, IoT and cybersecurity. These are starter posts, not an automatically updated news feed.</p><input id="search" aria-label="Search technology articles" type="search" placeholder="Search articles: OTA, MQTT, AI..."><div class="filter" id="filters" aria-label="Article categories"></div><div class="grid" id="articles"></div><div id="reader" hidden aria-live="polite"></div></div></section>
-<section id="collaborate">
-  <div class="wrap">
-    <div class="eyebrow">05 / Collaboration</div>
-    <h2>Let's build useful open research</h2>
-    <p class="section-copy">Contribute ideas, architectures, tests, documentation or prototypes in embedded systems and connected mobility.</p>
-    <div class="grid two">
-      <article class="card">
-        <h3>Contribute to a project</h3>
-        <p>Share an improvement to an existing project or suggest an experiment.</p>
-        <a href="#contact">Share a project idea <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="card">
-        <h3>Propose collaboration</h3>
-        <p>Bring a problem statement or research question for discussion.</p>
-        <a href="#contact">Propose joint research <span aria-hidden="true">→</span></a>
-      </article>
-    </div>
-  </div>
-</section>
+    </ul></dialog>
 <section id="contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <div class="eyebrow">06 / Contact</div>
+    <div class="eyebrow">05 / Contact</div>
     <h2 id="contact-title" tabindex="-1">Let’s connect</h2>
     <p class="section-copy">Ask about an engineering project, share an idea, or propose a collaboration.</p>
     <form class="card contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post">
       <input type="hidden" name="access_key" value="311c2443-8570-46dd-8660-170cf3c6ae60">
       <input type="hidden" name="subject" value="Embedded Intelligence website inquiry">
       <input type="hidden" name="from_name" value="Embedded Intelligence">
-      <div hidden><label><input type="checkbox" name="botcheck" tabindex="-1"> Leave unchecked</label></div>
+      <div class="contact-trap" aria-hidden="true"><input name="website_url" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
       <fieldset class="contact-fields">
+        <div class="contact-message"><label for="inquiry-type">Inquiry type</label><select id="inquiry-type" name="inquiry_type"><option>General inquiry</option><option>Project walkthrough</option><option>Source Code Access Request</option></select></div>
+        <div id="access-purpose" class="contact-message" hidden><label for="evaluation-purpose">Role, organization and evaluation purpose</label><input id="evaluation-purpose" name="evaluation_purpose" maxlength="500" disabled><p>Use a work or academic email. Access is reviewed by the owner before any materials are shared. Mention if your evaluation requires an NDA.</p></div>
         <div>
           <label for="contact-name">Name <span>(optional)</span></label>
           <input id="contact-name" name="name" type="text" maxlength="100" autocomplete="name">
@@ -430,23 +294,12 @@
     </form>
   </div>
 </section>
-<section id="site-media" aria-labelledby="site-media-title" hidden>
-  <div class="wrap">
-    <h2 id="site-media-title">Media &amp; downloads</h2>
-    <div class="site-images" id="site-images" hidden></div>
-    <ul class="site-downloads" id="site-downloads" hidden></ul>
+</main><footer><aside class="wrap site-purpose" aria-labelledby="site-purpose-title">
+  <div class="purpose-note">
+    <h2 id="site-purpose-title">Learning and Collaboration</h2>
+    <p>I created this website for learning, study, and collaboration. Every project reflects my own ideas and engineering experience. This website and its projects are for non-commercial use only. Commercial use and commercial training are excluded.</p>
+    <p>Have a creative idea or an improvement? <a href="#contact">Share it through the contact form.</a></p>
   </div>
-</section>
-</main><footer><div class="wrap">© <span id="year"></span> Yatish Shah · Embedded Intelligence <a class="editor-link" href="https://app.pagescms.org/">Site editor</a></div></footer>
-<script>
-const posts=[
-{cat:"Automotive",title:"OTA updates: staging, validation and recovery",date:"2026-11-22",excerpt:"A firmware update architecture primer for connected devices.",body:"A robust updater downloads firmware into nonvolatile staging storage before switching the running image. The device validates integrity and signing keys, checks compatibility and activates only authorized firmware. A/B partitions or another recovery mechanism allow rollback after failed health checks. TLS protects transport; signed firmware protects authenticity. Production systems must plan for power interruptions, anti-rollback protection and key management."},
-{cat:"Telematics",title:"Vehicle signals to cloud events",date:"2026-11-22",excerpt:"CAN-FD, gateway services, event detection and secure MQTT delivery.",body:"A vehicle gateway receives signals, translates or routes them into typed events, and supplies services such as diagnostics or hazard detection. An event detector can preserve ring-buffer history before a telematics service publishes to a cloud broker over MQTT over TLS/TCP. Reliability, buffering, latency, privacy and protocol boundaries must be reviewed against product requirements."},
-{cat:"AI",title:"Generative AI in embedded engineering",date:"2026-11-22",excerpt:"Useful assistance with clear validation boundaries.",body:"Generative AI can support architecture exploration, requirement analysis, documentation, test case drafting and code reviews. It cannot replace measured timing, deterministic software verification, physical testing or safety/security approval. Keep reviewable outputs, reproducible tests, requirement traceability and confidential code handling policies."},
-{cat:"Cybersecurity",title:"Defense in depth for connected vehicles",date:"2026-11-22",excerpt:"Root of trust, secure boot, transport security and updates.",body:"Secure connected systems combine verified boot, trusted device identities, key protection, controlled diagnostic access, authenticated software updates and monitoring. A threat model should consider physical interfaces, diagnostic services, ECUs, gateways, cloud endpoints and the update supply chain."}
-];
-const filters=document.getElementById("filters"),articles=document.getElementById("articles"),search=document.getElementById("search"),reader=document.getElementById("reader");let selected="All";
-for(const cat of ["All",...new Set(posts.map(p=>p.cat))]){let b=document.createElement("button");b.textContent=cat;b.type="button";b.addEventListener("click",()=>{selected=cat;render()});filters.append(b)}
-function render(){for(const b of filters.children)b.setAttribute("aria-pressed",String(b.textContent===selected));articles.replaceChildren();const q=search.value.toLowerCase().trim();const found=posts.filter(p=>(selected==="All"||p.cat===selected)&&[p.cat,p.title,p.excerpt,p.body].join(" ").toLowerCase().includes(q));for(const p of found){let b=document.createElement("button");b.type="button";b.className="card article";let c=document.createElement("div");c.className="label";c.textContent=p.cat+" · "+p.date;let h=document.createElement("h3");h.textContent=p.title;let s=document.createElement("p");s.textContent=p.excerpt;let more=document.createElement("small");more.textContent="Read article →";b.append(c,h,s,more);b.addEventListener("click",()=>{reader.replaceChildren();let close=document.createElement("button");close.textContent="Close";close.addEventListener("click",()=>{reader.hidden=true});let title=document.createElement("h3");title.textContent=p.title;let body=document.createElement("p");body.textContent=p.body;reader.append(close,title,body);reader.hidden=false;reader.scrollIntoView({behavior:"smooth"})});articles.append(b)}if(!found.length){let msg=document.createElement("p");msg.className="muted";msg.textContent="No matching articles.";articles.append(msg)}}
-search.addEventListener("input",render);document.getElementById("year").textContent=new Date().getFullYear();render();
-</script></body></html>
+</aside>
+<div class="wrap">© <span id="year"></span> Yatish Shah · Embedded Intelligence</div></footer>
+</body></html>
