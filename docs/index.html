@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
-<meta name="description" content="Embedded Intelligence brings together independent projects in embedded systems, automotive software and applied AI.">
+<meta name="description" content="Embedded Intelligence showcases embedded and automotive software, a working local AI assistant, and C++ and Python learning projects.">
 <title>Embedded Intelligence</title>
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="projects.css?v=2">
@@ -22,6 +22,20 @@
 <section id="projects">
   <div class="wrap">
     <p class="label">01 / Projects</p><h2>Flagship Engineering Projects</h2>
+
+    <article class="card featured-project" id="local-ai-assistant" aria-labelledby="local-ai-assistant-title">
+      <p class="label">Featured working application</p>
+      <div class="feature-heading"><div><h3 id="local-ai-assistant-title">Local AI Assistant</h3>
+      <p class="feature-subtitle">Your project knowledge. A working AI assistant on your own machine.</p></div></div>
+      <p>A fully functional local assistant that turns source code, PDFs, Markdown, text and ARXML files into a searchable knowledge base. Ask in Hindi or English and receive streamed answers with clickable source citations, directly in a browser.</p>
+      <p>The engineering brings together a <strong>C++ ingestion and hybrid retrieval engine</strong>, a <strong>Python FastAPI backend</strong> and a <strong>React / TypeScript interface</strong>. Keyword and semantic search find relevant project context before a local model generates an answer through llama.cpp.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">C++</li><li class="chip">Python / FastAPI</li><li class="chip">React / TypeScript</li><li class="chip">RAG</li><li class="chip">Hybrid search</li><li class="chip">llama.cpp</li><li class="chip">Local model inference</li><li class="chip">Windows / WSL2</li></ul>
+      <div class="feature-notes"><div><h4>From documents to grounded answers</h4>
+      <ol class="advice-flow"><li>Add files, folders or WSL sources to a knowledge collection.</li><li>Index and retrieve relevant passages using semantic and keyword search.</li><li>Stream an answer with citations back to the browser; revisit it through saved chat history.</li></ol></div>
+      <div class="scope-note"><h4>Working on a CPU-only laptop</h4><p>The Windows desktop launcher and local question-answering workflow have been exercised successfully. The 8 GB laptop profile uses a Qwen 2B model plus embeddings through llama.cpp.</p></div></div>
+      <p>Built-in workflows cover code explanation, code review, document summaries, Mermaid diagrams and read-only GitHub access. Document processing and model inference run locally; an explicit GitHub request uses the connected GitHub service.</p>
+      <div class="project-actions"><a class="btn alt" href="#contact" data-access-project="Local AI Assistant">Request Source Access</a></div>
+    </article>
 
     <article class="card flagship" id="adaptive-idc" aria-labelledby="adaptive-idc-title">
       <div class="flagship-lead">
@@ -148,6 +162,28 @@
       </div>
     <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewBox="0 0 360 266" role="img" aria-label="FleetSentinel high-level overview: STM32 sensor node — I²C and SPI; Firmware monitoring — Filter readings and raise alerts; Fleet transport — MQTT over TLS; Simulated IoT hub — Service alerts and signed updates"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"/><text x="15" y="23">STM32 sensor node</text><text x="15" y="42" class="flow-detail">I²C and SPI</text><path d="M180 53v13m-4 -4 4 4 4 -4"/><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"/><text x="15" y="93">Firmware monitoring</text><text x="15" y="112" class="flow-detail">Filter readings and raise alerts</text><path d="M180 123v13m-4 -4 4 4 4 -4"/><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"/><text x="15" y="163">Fleet transport</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"/><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"/><text x="15" y="233">Simulated IoT hub</text><text x="15" y="252" class="flow-detail">Service alerts and signed updates</text></svg></details><a class="btn alt" href="#contact" data-access-project="FleetSentinel">Request Source Access</a></div>
 </article>
+
+    <article class="card featured-project" id="deetya-core" aria-labelledby="deetya-core-title">
+      <p class="label">C++20 &amp; Python programming</p>
+      <div class="feature-heading"><div><h3 id="deetya-core-title">Deetya Core</h3>
+      <p class="feature-subtitle">A hands-on study of portfolio software and explainable calculations</p></div></div>
+      <p>A personal software engineering project built with <strong>C++20</strong> and <strong>Python programming</strong>. It explores portfolio data handling, technical indicator calculations and market-brief presentation through a C++ command-line engine and a local Python web interface.</p>
+      <p>The emphasis is on implementation: tracing calculations, explaining factor contributions, validating reports and separating the computational engine from the presentation layer.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">C++20</li><li class="chip">Python programming</li><li class="chip">Technical indicators</li><li class="chip">Explainable calculations</li><li class="chip">Local web UI</li><li class="chip">CMake</li></ul>
+      <aside class="note" aria-label="Educational use and financial disclaimer"><strong>Learning only · No live market data</strong><p>For personal learning, self-study and software experimentation only. This website displays and supplies no live market data. Any example figures are synthetic or simulated; they are not market quotations or evidence of investment performance.</p><p>This project is not an investment advisory or research service. Its outputs are not financial advice, investment recommendations, buy/sell/hold calls or price targets. It is not for real-money trading, algorithmic trading or commercial use, and has no broker order-execution connectivity.</p></aside>
+      <div class="project-actions"><a class="btn alt" href="#contact" data-access-project="Deetya Core">Request Source Access</a></div>
+    </article>
+
+    <article class="card featured-project" id="prayati-quant" aria-labelledby="prayati-quant-title">
+      <p class="label">Local AI integration &amp; data pipelines</p>
+      <div class="feature-heading"><div><h3 id="prayati-quant-title">Prayati Quant</h3>
+      <p class="feature-subtitle">An explainable research-engine experiment with local LLM integration</p></div></div>
+      <p>A C++ research-engine learning project that integrates a <strong>local language model through llama.cpp</strong>. A synthetic-data pipeline explores ingestion, data-quality checks, factor calculations and Markdown report generation. The implementation uses modern C++ and builds in C++23 mode.</p>
+      <p>The model adds a grounded, critical review of computed facts. Model calls are audited and cached; outputs undergo schema and grounding checks. The AI commentary cannot change the engine's calculated result.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">Modern C++ / C++23</li><li class="chip">llama.cpp</li><li class="chip">Local LLM integration</li><li class="chip">SQLite</li><li class="chip">Synthetic data</li><li class="chip">Grounding checks</li><li class="chip">Audit logging</li></ul>
+      <aside class="note" aria-label="Educational use and financial disclaimer"><strong>Learning only · No live market data</strong><p>For personal learning, self-study and software experimentation only. This website displays and supplies no live market data. Any example figures are synthetic or simulated; they are not market quotations or evidence of investment performance.</p><p>This project is not an investment advisory or research service. Its outputs are not financial advice, investment recommendations, buy/sell/hold calls or price targets. It is not for real-money trading, algorithmic trading or commercial use, and has no broker order-execution connectivity.</p></aside>
+      <div class="project-actions"><a class="btn alt" href="#contact" data-access-project="Prayati Quant">Request Source Access</a></div>
+    </article>
 
     <h3 class="other-projects-title">Other projects</h3>
     <div class="grid two project-repositories">
