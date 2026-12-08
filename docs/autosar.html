@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
+<meta name="description" content="Yatish Shah: embedded software architecture, automotive systems, connected devices and practical local AI."><title>AUTOSAR | Embedded Intelligence</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="projects.css?v=2"><link rel="stylesheet" href="contact.css?v=3"><link rel="stylesheet" href="flagship.css"><link rel="stylesheet" href="portfolio.css?v=2"><link rel="stylesheet" href="layout.css?v=1">
+<script src="site.js?v=1" defer></script></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<aside class="site-sidebar"><a class="site-brand" href="index.html"><span class="brand-mark" aria-hidden="true">EI</span><span>Embedded<br>Intelligence</span></a>
+<p class="sidebar-caption">Yatish Shah<br><span>Embedded Software Architect</span></p>
+<nav class="site-navigation" aria-label="Main navigation"><a href="index.html" data-page="index.html">Overview</a><a href="projects.html" data-page="projects.html">Projects</a><a href="skills.html" data-page="skills.html">Key Skills</a><a href="experience.html" data-page="experience.html">Experience</a><a href="insights.html" data-page="insights.html">Insights</a><a href="autosar.html" data-page="autosar.html" aria-current="page">AUTOSAR</a><a href="contact.html" data-page="contact.html">Contact</a></nav>
+<div class="sidebar-bottom"><span class="availability-dot" aria-hidden="true"></span>16+ years in engineering<p>Automotive · Embedded · AI</p></div></aside>
+<main class="site-main" id="main"><section id="autosar-comparison">
+  <div class="wrap">
+    <p class="label">AUTOSAR</p><h1>AUTOSAR Classic vs. Adaptive</h1>
+    <p class="section-copy">Classic gives microcontroller ECUs a configured execution model for functions that must meet tight deadlines. Adaptive gives higher-performance computers a service-oriented runtime for applications that run as processes and evolve through software deployments.</p>
+
+    <div class="stack-comparison" aria-label="Side-by-side AUTOSAR architecture diagrams">
+      <figure class="card stack-diagram classic-stack">
+        <figcaption>Classic Platform <span>Microcontroller ECU</span></figcaption>
+        <svg class="flow-svg" viewbox="0 0 360 266" role="img" aria-label="Application SWCs architecture: Application SWCs — Runnables; Generated RTE — Component ports; Basic software — Services, ECU abstraction and MCAL; Microcontroller — Timers, ADC and CAN"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Application SWCs</text><text x="15" y="42" class="flow-detail">Runnables</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Generated RTE</text><text x="15" y="112" class="flow-detail">Component ports</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Basic software</text><text x="15" y="182" class="flow-detail">Services, ECU abstraction and MCAL</text><path d="M180 193v13m-4 -4 4 4 4 -4"></path><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="233">Microcontroller</text><text x="15" y="252" class="flow-detail">Timers, ADC and CAN</text></svg>
+      </figure>
+      <figure class="card stack-diagram adaptive-stack">
+        <figcaption>Adaptive Platform <span>Microprocessor or SoC</span></figcaption>
+        <svg class="flow-svg" viewbox="0 0 360 336" role="img" aria-label="Adaptive applications architecture: Adaptive applications — Managed C++ processes; ARA interfaces — ara::com and ara::exec; Platform services — Lifecycle, health and persistence; POSIX OS — Scheduling, memory and networking; Compute hardware — Multicore SoC"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Adaptive applications</text><text x="15" y="42" class="flow-detail">Managed C++ processes</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">ARA interfaces</text><text x="15" y="112" class="flow-detail">ara::com and ara::exec</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Platform services</text><text x="15" y="182" class="flow-detail">Lifecycle, health and persistence</text><path d="M180 193v13m-4 -4 4 4 4 -4"></path><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="233">POSIX OS</text><text x="15" y="252" class="flow-detail">Scheduling, memory and networking</text><path d="M180 263v13m-4 -4 4 4 4 -4"></path><rect x="2" y="282" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="303">Compute hardware</text><text x="15" y="322" class="flow-detail">Multicore SoC</text></svg>
+      </figure>
+    </div>
+
+    <div class="comparison-table-wrap" role="region" aria-label="AUTOSAR Classic and Adaptive comparison table" tabindex="0">
+      <table class="platform-table">
+        <caption>What changes in the engineering work</caption>
+        <thead><tr><th scope="col">Engineering concern</th><th scope="col">Classic</th><th scope="col">Adaptive</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Execution</th><td>Runnables mapped to configured OS tasks, events and timing.</td><td>Executables managed as processes, with startup and lifecycle defined through manifests and platform management.</td></tr>
+          <tr><th scope="row">Communication</th><td>Signals and PDUs are common, for example on CAN or LIN. Interfaces are configured and integrated through the RTE.</td><td>Service methods, events and discovery are common. Applications use <code>ara::com</code>, with bindings such as SOME/IP.</td></tr>
+          <tr><th scope="row">Deployment</th><td>Application, RTE and BSW are typically integrated into an ECU firmware image. Updates can be delivered through a bootloader.</td><td>Applications and platform software can be deployed in packages. Update and Configuration Management supports their lifecycle.</td></tr>
+          <tr><th scope="row">Design focus</th><td>Bounded timing, interrupt behavior and predictable resource use on a constrained ECU.</td><td>Process isolation, service availability, compute resources and software lifecycle across applications.</td></tr>
+          <tr><th scope="row">Typical use</th><td>Body control, powertrain control and time-sensitive I/O.</td><td>Central compute, data fusion and connected-vehicle services.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid two autosar-reasons">
+      <article class="card">
+        <h3>Why two stacks?</h3>
+        <p>A control ECU may need an I/O loop to finish on every cycle within a tight memory budget. A central computer may need to discover services, restart a failed process, and update software components independently. A single mandatory runtime would either bring process and update machinery to small control ECUs or leave central computers to build those services separately. Both can be designed for safety, with requirements and timing validated at the system level.</p>
+      </article>
+      <article class="card">
+        <h3>Why learn both?</h3>
+        <p>Classic teaches you to trace a signal through drivers, BSW and the RTE to a runnable. Adaptive teaches you to trace a service through discovery, process startup and deployment. Knowing both helps you design the gateway boundary and diagnose whether a missed event comes from sampling, routing, service availability or application behavior.</p>
+      </article>
+    </div>
+
+    <figure class="architecture autosar-gateway">
+      <figcaption>How both platforms work in one vehicle</figcaption>
+      <div class="architecture-body diagram-group">
+        <svg class="flow-svg" viewbox="0 0 360 196" role="img" aria-label="Classic ECU architecture: Classic ECU — CAN-FD signals; Vehicle gateway — Automotive Ethernet; Adaptive application — SOME/IP service"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Classic ECU</text><text x="15" y="42" class="flow-detail">CAN-FD signals</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Vehicle gateway</text><text x="15" y="112" class="flow-detail">Automotive Ethernet</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Adaptive application</text><text x="15" y="182" class="flow-detail">SOME/IP service</text></svg>
+      </div>
+    </figure>
+    <p class="autosar-sources">References <a href="https://www.autosar.org/standards/classic-platform/">AUTOSAR Classic Platform</a> · <a href="https://www.autosar.org/standards/adaptive-platform/">AUTOSAR Adaptive Platform</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer"><p>© <span id="year">2026</span> Yatish Shah · Embedded Intelligence</p><p>Personal projects: learning and non-commercial use. Professional summaries describe client work delivered through my employers.</p></footer></body></html>

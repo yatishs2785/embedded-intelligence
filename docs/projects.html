@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https://api.web3forms.com; form-action https://api.web3forms.com; base-uri 'none'; object-src 'none'">
+<meta name="description" content="Yatish Shah: embedded software architecture, automotive systems, connected devices and practical local AI."><title>Projects | Embedded Intelligence</title>
+<link rel="stylesheet" href="base.css"><link rel="stylesheet" href="projects.css?v=2"><link rel="stylesheet" href="contact.css?v=3"><link rel="stylesheet" href="flagship.css"><link rel="stylesheet" href="portfolio.css?v=2"><link rel="stylesheet" href="layout.css?v=1">
+<script src="site.js?v=1" defer></script><script src="flagship.js?v=2" defer></script></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<aside class="site-sidebar"><a class="site-brand" href="index.html"><span class="brand-mark" aria-hidden="true">EI</span><span>Embedded<br>Intelligence</span></a>
+<p class="sidebar-caption">Yatish Shah<br><span>Embedded Software Architect</span></p>
+<nav class="site-navigation" aria-label="Main navigation"><a href="index.html" data-page="index.html">Overview</a><a href="projects.html" data-page="projects.html" aria-current="page">Projects</a><a href="skills.html" data-page="skills.html">Key Skills</a><a href="experience.html" data-page="experience.html">Experience</a><a href="insights.html" data-page="insights.html">Insights</a><a href="autosar.html" data-page="autosar.html">AUTOSAR</a><a href="contact.html" data-page="contact.html">Contact</a></nav>
+<div class="sidebar-bottom"><span class="availability-dot" aria-hidden="true"></span>16+ years in engineering<p>Automotive · Embedded · AI</p></div></aside>
+<main class="site-main" id="main"><section id="projects">
+  <div class="wrap">
+    <p class="label">Personal projects</p><h1>Personal engineering projects</h1>
+
+    <div class="project-showcase"><article class="card featured-project" id="local-ai-assistant" aria-labelledby="local-ai-assistant-title">
+      <p class="label">Featured working application</p>
+      <div class="feature-heading"><div><h3 id="local-ai-assistant-title">Local AI Assistant</h3>
+      <p class="feature-subtitle">Your project knowledge. A working AI assistant on your own machine.</p></div></div>
+      <p>A fully functional local assistant that turns source code, PDFs, Markdown, text and ARXML files into a searchable knowledge base. Ask in Hindi or English and receive streamed answers with clickable source citations, directly in a browser.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">C++</li><li class="chip">Python / FastAPI</li><li class="chip">React / TypeScript</li><li class="chip">RAG</li><li class="chip">Hybrid search</li><li class="chip">llama.cpp</li><li class="chip">Local model inference</li><li class="chip">Windows / WSL2</li></ul>
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The engineering brings together a <strong>C++ ingestion and hybrid retrieval engine</strong>, a <strong>Python FastAPI backend</strong> and a <strong>React / TypeScript interface</strong>. Keyword and semantic search find relevant project context before a local model generates an answer through llama.cpp.</p>
+      <div class="feature-notes"><div><h4>From documents to grounded answers</h4>
+      <ol class="advice-flow"><li>Add files, folders or WSL sources to a knowledge collection.</li><li>Index and retrieve relevant passages using semantic and keyword search.</li><li>Stream an answer with citations back to the browser; revisit it through saved chat history.</li></ol></div>
+      <div class="scope-note"><h4>Working on a CPU-only laptop</h4><p>The Windows desktop launcher and local question-answering workflow have been exercised successfully. The 8 GB laptop profile uses a Qwen 2B model plus embeddings through llama.cpp.</p></div></div>
+      <p>Built-in workflows cover code explanation, code review, document summaries, Mermaid diagrams and read-only GitHub access. Document processing and model inference run locally; an explicit GitHub request uses the connected GitHub service.</p>
+      </details><div class="project-actions"><a class="btn alt" href="contact.html?project=Local+AI+Assistant" data-access-project="Local AI Assistant">Request Source Access</a></div>
+    </article>
+
+    <article class="card flagship" id="adaptive-idc" aria-labelledby="adaptive-idc-title">
+      <div class="flagship-lead">
+        <div class="flagship-intro">
+          <p class="label flagship-label">Flagship project</p>
+          <h3 id="adaptive-idc-title">Adaptive AUTOSAR IDC + AI DevFlow</h3>
+          <p class="flagship-hook">A warning flashes. <span>Then it disappears.</span></p>
+          <p>By the time the vehicle reaches the workshop, the dashboard looks normal. What happened just before the warning appeared?</p>
+          <p>In this simulated drive, you’re the driver. Press <strong>Log Defect</strong> to preserve the clues an engineer would need to investigate.</p>
+        </div>
+        <div class="flagship-dashboard" id="idc-demo" data-stage="ready">
+          <div class="dashboard-top">
+            <h4>Simulated drive</h4>
+            <span class="dashboard-signal" id="idc-signal" aria-hidden="true">Ready</span>
+          </div>
+          <div class="telemetry" aria-label="Simulated telemetry">
+<div>Vehicle speed<strong id="speed">0 km/h</strong></div><div>Coolant temp<strong id="coolant">88 °C</strong></div><div>Battery voltage<strong id="voltage">12.6 V</strong></div><div>Active DTC<strong id="dtc">None</strong></div></div>
+<div class="buffer-timeline" aria-label="Conceptual diagnostic window"><span>Pre-trigger buffer</span><b>Trigger</b><span>Post-trigger window</span></div>
+<div class="dashboard-panel">
+            <div class="dashboard-gauge" aria-hidden="true">
+              <span class="dashboard-needle"></span>
+              <span class="dashboard-hub"></span>
+            </div>
+            <div class="dashboard-readout" role="status" aria-atomic="true">
+              <p class="dashboard-state" id="idc-state">Systems normal</p>
+              <p id="idc-detail">A brief warning interrupts a simulated drive.</p>
+            </div>
+          </div>
+          <button class="btn dashboard-action" id="idc-action" type="button" hidden>Play the fault scenario</button>
+          <noscript><p class="dashboard-fallback">During the simulated drive, a warning appears and clears. The driver presses Log Defect so an engineer can review what happened.</p></noscript>
+        </div>
+      </div>
+
+      <details class="project-detail"><summary>Explore the engineering</summary><div class="flagship-stories">
+        <div>
+          <h4>The vehicle problem</h4>
+          <p>Intermittent faults can vanish before a technician sees them. A driver-triggered capture gives the technician a record of the event to review when it can’t be reproduced.</p>
+        </div>
+        <div>
+          <h4>The engineering workflow</h4>
+          <p>The same feature moves from requirement to design, code, tests, and a report. AI assists with the work, and a human reviews the evidence at each approval gate.</p>
+        </div>
+      </div>
+
+      <h4 class="flagship-verification">What was verified</h4>
+      <ul class="flagship-results">
+        <li><strong>13</strong><span>automated tests passed</span></li>
+        <li><strong>15</strong><span>requirements mapped to tests</span></li>
+        <li><strong>6</strong><span>review gates exercised in rehearsal</span></li>
+      </ul>
+
+      <div class="flagship-invite">
+        <p>Want to see how the capture works and how the AI workflow checks it?</p>
+        <a class="btn" href="contact.html?walkthrough=Adaptive+AUTOSAR+IDC+%2B+AI+DevFlow" id="idc-walkthrough" data-project="Adaptive AUTOSAR IDC + AI DevFlow">Request a project walkthrough</a>
+      </div>
+    </details><div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewbox="0 0 360 196" role="img" aria-label="Adaptive AUTOSAR IDC + AI DevFlow high-level overview: Simulated drive — A transient fault appears; Driver logs the event — Review a diagnostic snapshot; Engineering review — Evaluate evidence and test results"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Simulated drive</text><text x="15" y="42" class="flow-detail">A transient fault appears</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Driver logs the event</text><text x="15" y="112" class="flow-detail">Review a diagnostic snapshot</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Engineering review</text><text x="15" y="182" class="flow-detail">Evaluate evidence and test results</text></svg></details><a class="btn alt" href="contact.html?project=Adaptive+AUTOSAR+IDC+%2B+AI+DevFlow" data-access-project="Adaptive AUTOSAR IDC + AI DevFlow">Request Source Access</a></div>
+</article>
+
+    <article class="card featured-project" id="driveduty" aria-labelledby="driveduty-title">
+      <div class="feature-heading">
+        <div>
+          <h3 id="driveduty-title">DriveDuty</h3>
+          <p class="feature-subtitle">Vehicle usage and maintenance advisor</p>
+        </div>
+      </div>
+      <p>DriveDuty is a private, Adaptive AUTOSAR-inspired research prototype that turns synthetic driving patterns into explainable maintenance advisories. C++20 services handle trip validation, rule evaluation and SQLite persistence. A Python simulator generates repeatable trips, and a Python telematics client sends advisories to a local broker or AWS IoT Core.</p>
+      <ul class="project-stack" aria-label="DriveDuty technologies">
+        <li class="chip">Adaptive AUTOSAR concepts</li><li class="chip">C++20</li>
+        <li class="chip">Python</li><li class="chip">SOME/IP</li><li class="chip">SQLite</li>
+        <li class="chip">MQTT / TLS</li><li class="chip">AWS IoT Core</li><li class="chip">GoogleTest</li>
+      </ul>
+
+
+
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The C++ application evaluates the latest five accepted trips. It flags frequent short cold starts, sustained idling, or both, and queues an advisory when the result changes. A review alert includes the evidence behind the recommendation, such as four short cold starts in the five-trip window.</p>
+      <div class="feature-notes">
+        <div>
+          <h4>How an advisory reaches the customer</h4>
+          <ol class="advice-flow">
+            <li>SignalBridge validates the trip and forwards it to DutyCore using SOME/IP.</li>
+            <li>DutyCore evaluates the rolling window and commits any new advisory to SQLite.</li>
+            <li>LinkNode publishes the advisory at MQTT QoS 1. A broker acknowledgment lets DutyCore mark the event delivered to the broker. An interrupted upload leaves it pending for retry.</li>
+            <li>In AWS mode, Lambda looks up the vehicle’s enabled contact route and uses a dispatch ledger to prevent duplicate customer notifications.</li>
+          </ol>
+        </div>
+        <div class="scope-note">
+          <h4>Implementation status</h4>
+          <p>GoogleTest and Python tests cover the local services and cloud request logic. Live AWS email and SIP delivery require a configured deployment. Protobuf and application-level messages from the cloud to the vehicle are proposed extensions.</p>
+        </div>
+      </div>
+    </details><div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewbox="0 0 360 266" role="img" aria-label="DriveDuty high-level overview: Vehicle simulator — Trip summaries; Vehicle edge services — SOME/IP over UDP/IP; Telematics uplink — MQTT over TLS; Cloud or local broker — Maintenance advisory delivery"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Vehicle simulator</text><text x="15" y="42" class="flow-detail">Trip summaries</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Vehicle edge services</text><text x="15" y="112" class="flow-detail">SOME/IP over UDP/IP</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Telematics uplink</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"></path><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="233">Cloud or local broker</text><text x="15" y="252" class="flow-detail">Maintenance advisory delivery</text></svg></details><a class="btn alt" href="contact.html?project=DriveDuty" data-access-project="DriveDuty">Request Source Access</a></div>
+</article>
+
+    <article class="card featured-project" id="fleetsentinel" aria-labelledby="fleetsentinel-title">
+      <div class="feature-heading">
+        <div>
+          <h3 id="fleetsentinel-title">FleetSentinel</h3>
+          <p class="feature-subtitle">STM32 sensor fleet with service alerts and signed OTA</p>
+        </div>
+      </div>
+      <p>FleetSentinel is a Classic AUTOSAR-inspired Embedded C project for monitoring multiple STM32 devices. Three device models read temperature and pressure over I²C and estimate battery level from voltage sampled over SPI. The same sensor and alert-processing code also builds for an STM32F401RE board.</p>
+      <ul class="project-stack" aria-label="FleetSentinel technologies">
+        <li class="chip">Classic AUTOSAR concepts</li><li class="chip">STM32F401RE</li>
+        <li class="chip">Embedded C</li><li class="chip">I²C / SPI</li><li class="chip">MQTT / TLS</li>
+        <li class="chip">Azure IoT Hub simulation</li><li class="chip">Signed A/B OTA</li>
+      </ul>
+
+
+
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The firmware requires two consecutive qualifying samples before raising an alert. It preserves valid readings when one bus fails. The simulated Azure IoT Hub tracks each device’s firmware version, maps alerts to maintenance actions, and forwards service tickets to a local HTTPS endpoint.</p>
+      <div class="feature-notes">
+        <div>
+          <h4>What the fleet demo shows</h4>
+          <ol class="advice-flow">
+            <li>A healthy device stays quiet. High temperature, abnormal pressure, low battery, and sensor-bus faults generate four service tickets across the other two devices.</li>
+            <li>The cloud selects a newer release using the reported firmware version. The device checks the manifest signature and image digest before staging it.</li>
+            <li>Two devices confirm firmware 1.1.0. The third keeps 1.0.0 after its trial fails. The cloud records each outcome.</li>
+          </ol>
+        </div>
+        <div class="scope-note">
+          <h4>Verification</h4>
+          <p>Thirteen tests passed, and the STM32F401RE firmware cross-compiled. The three-device cloud and OTA flow was tested locally. Physical-board testing remains pending.</p>
+        </div>
+      </div>
+    </details><div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewbox="0 0 360 266" role="img" aria-label="FleetSentinel high-level overview: STM32 sensor node — I²C and SPI; Firmware monitoring — Filter readings and raise alerts; Fleet transport — MQTT over TLS; Simulated IoT hub — Service alerts and signed updates"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">STM32 sensor node</text><text x="15" y="42" class="flow-detail">I²C and SPI</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Firmware monitoring</text><text x="15" y="112" class="flow-detail">Filter readings and raise alerts</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Fleet transport</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"></path><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="233">Simulated IoT hub</text><text x="15" y="252" class="flow-detail">Service alerts and signed updates</text></svg></details><a class="btn alt" href="contact.html?project=FleetSentinel" data-access-project="FleetSentinel">Request Source Access</a></div>
+</article>
+
+    <article class="card featured-project" id="deetya-core" aria-labelledby="deetya-core-title">
+      <p class="label">C++20 &amp; Python programming</p>
+      <div class="feature-heading"><div><h3 id="deetya-core-title">Deetya Core</h3>
+      <p class="feature-subtitle">A hands-on study of portfolio software and explainable calculations</p></div></div>
+      <p>A personal software engineering project built with <strong>C++20</strong> and <strong>Python programming</strong>. It explores portfolio data handling, technical indicator calculations and market-brief presentation through a C++ command-line engine and a local Python web interface.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">C++20</li><li class="chip">Python programming</li><li class="chip">Technical indicators</li><li class="chip">Explainable calculations</li><li class="chip">Local web UI</li><li class="chip">CMake</li></ul>
+      <aside class="note" aria-label="Educational use and financial disclaimer"><strong>Learning only · No live market data</strong><p>For personal learning, self-study and software experimentation only. This website displays and supplies no live market data. Any example figures are synthetic or simulated; they are not market quotations or evidence of investment performance.</p><p>This project is not an investment advisory or research service. Its outputs are not financial advice, investment recommendations, buy/sell/hold calls or price targets. It is not for real-money trading, algorithmic trading or commercial use, and has no broker order-execution connectivity.</p></aside>
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The emphasis is on implementation: tracing calculations, explaining factor contributions, validating reports and separating the computational engine from the presentation layer.</p>
+      </details><div class="project-actions"><a class="btn alt" href="contact.html?project=Deetya+Core" data-access-project="Deetya Core">Request Source Access</a></div>
+    </article>
+
+    <article class="card featured-project" id="prayati-quant" aria-labelledby="prayati-quant-title">
+      <p class="label">Local AI integration &amp; data pipelines</p>
+      <div class="feature-heading"><div><h3 id="prayati-quant-title">Prayati Quant</h3>
+      <p class="feature-subtitle">An explainable research-engine experiment with local LLM integration</p></div></div>
+      <p>A C++ research-engine learning project that integrates a <strong>local language model through llama.cpp</strong>. A synthetic-data pipeline explores ingestion, data-quality checks, factor calculations and Markdown report generation. The implementation uses modern C++ and builds in C++23 mode.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">Modern C++ / C++23</li><li class="chip">llama.cpp</li><li class="chip">Local LLM integration</li><li class="chip">SQLite</li><li class="chip">Synthetic data</li><li class="chip">Grounding checks</li><li class="chip">Audit logging</li></ul>
+      <aside class="note" aria-label="Educational use and financial disclaimer"><strong>Learning only · No live market data</strong><p>For personal learning, self-study and software experimentation only. This website displays and supplies no live market data. Any example figures are synthetic or simulated; they are not market quotations or evidence of investment performance.</p><p>This project is not an investment advisory or research service. Its outputs are not financial advice, investment recommendations, buy/sell/hold calls or price targets. It is not for real-money trading, algorithmic trading or commercial use, and has no broker order-execution connectivity.</p></aside>
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The model adds a grounded, critical review of computed facts. Model calls are audited and cached; outputs undergo schema and grounding checks. The AI commentary cannot change the engine's calculated result.</p>
+      </details><div class="project-actions"><a class="btn alt" href="contact.html?project=Prayati+Quant" data-access-project="Prayati Quant">Request Source Access</a></div>
+    </article>
+
+    </div><h3 class="other-projects-title">Other projects</h3>
+    <div class="grid two project-repositories">
+      <article class="card">
+        <h4>lwdb-embedded</h4>
+        <p>A lightweight, modular C++ database library with a SQL-like interface for embedded and edge devices.</p>
+      <div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewbox="0 0 360 196" role="img" aria-label="LWDB Embedded high-level overview: Embedded application — Requests data operations; C++ library — SQL-like interface; Local storage — Embedded data persistence"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">Embedded application</text><text x="15" y="42" class="flow-detail">Requests data operations</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">C++ library</text><text x="15" y="112" class="flow-detail">SQL-like interface</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Local storage</text><text x="15" y="182" class="flow-detail">Embedded data persistence</text></svg></details><a class="btn alt" href="contact.html?project=LWDB+Embedded" data-access-project="LWDB Embedded">Request Source Access</a></div>
+</article>
+      <article class="card">
+        <h4>STM32 RFID Reader Demo</h4>
+        <p>Bare-metal Embedded C firmware that reads ISO/IEC 14443 Type A tag UIDs through an MFRC522 over SPI and reports them over UART.</p>
+      </article>
+      <article class="card">
+        <h4>Engineering Services Portal</h4>
+        <p>An ASP.NET Web Forms demo with a C# service catalog, training pages and a validated enquiry preview.</p>
+      </article>
+      <article class="card">
+        <h4>PIC Blood Pressure Monitor Prototype</h4>
+        <p>A PIC16F877A bench prototype that samples pressure-sensor signals and displays raw ADC counts on an LCD.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer"><p>© <span id="year">2026</span> Yatish Shah · Embedded Intelligence</p><p>Personal projects: learning and non-commercial use. Professional summaries describe client work delivered through my employers.</p></footer></body></html>

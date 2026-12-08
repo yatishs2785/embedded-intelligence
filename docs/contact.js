@@ -5,10 +5,9 @@
   const send = document.getElementById("contact-send");
   const status = document.getElementById("contact-status");
 
-  const walkthrough = document.getElementById("idc-walkthrough");
   const subject = form.elements.namedItem("subject");
   const defaultSubject = subject.value;
-  const walkthroughSubject = `Walkthrough request: ${walkthrough.dataset.project}`;
+  const walkthroughSubject = "Project walkthrough";
 
   const inquiry = document.getElementById("inquiry-type");
   const purposeGroup = document.getElementById("access-purpose");
@@ -31,6 +30,19 @@
   });
 
   let prefill = "";
+  const params = new URLSearchParams(window.location.search);
+  const requestedProject = (params.get("project") || "").slice(0, 160);
+  const requestedWalkthrough = (params.get("walkthrough") || "").slice(0, 160);
+  if (requestedProject || requestedWalkthrough) {
+    inquiry.value = requestedProject ? accessType : "Project walkthrough";
+    subject.value = (requestedProject ? accessType : "Walkthrough request") + ": " + (requestedProject || requestedWalkthrough);
+    prefill = requestedProject
+      ? "Hello Yatish, I would like to request access to review " + requestedProject + ". My role/organization and intended evaluation purpose are:"
+      : "Hello Yatish, I would like a project walkthrough of " + requestedWalkthrough + ".";
+    message.value = prefill + "\n\n";
+  }
+  syncInquiry();
+
   for (const link of document.querySelectorAll("[data-access-project], #idc-walkthrough")) {
     link.addEventListener("click", () => {
       if (send.disabled) return;
@@ -105,3 +117,4 @@
     }
   });
 })();
+
