@@ -11,17 +11,22 @@
 <link rel="stylesheet" href="flagship.css">
 <script src="contact.js?v=3" defer></script>
 <script src="flagship.js?v=2" defer></script>
-<link rel="stylesheet" href="portfolio.css">
-<script src="insights.js" defer></script>
+<link rel="stylesheet" href="portfolio.css?v=2">
+<script src="insights.js?v=2" defer></script>
 <script src="portfolio.js" defer></script>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="#home">Embedded Intelligence</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#autosar-comparison">AUTOSAR</a><a href="#insights">Insights</a><a href="#contact">Contact</a><a class="profile-toggle" href="#about" id="profile-toggle">Architect Profile</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="#home">Embedded Intelligence</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#key-skills">Key Skills</a><a href="#experience">Experience</a><a href="#clients">Clients</a><a href="#autosar-comparison">AUTOSAR</a><a href="#insights">Insights</a><a href="#contact">Contact</a><a class="profile-toggle" href="#about" id="profile-toggle">Architect Profile</a></nav></div></header>
 <main>
 <div class="wrap compact-banner" id="home"><h1>Embedded Intelligence <span>— Automotive &amp; Edge AI Systems</span></h1></div>
+<section id="clients" aria-labelledby="clients-title"><div class="wrap">
+<p class="label">Client experience</p><h2 id="clients-title">Clients I’ve worked with</h2>
+<p class="section-copy">Engineering delivery for these client organizations through my roles at Wipro, KPIT Technologies, HCL Technologies, Artech, L&amp;T Infotech and PASL.</p>
+<ul class="client-list" aria-label="Client organizations"><li>Ford</li><li>Cummins</li><li>Telstra</li><li>John Deere</li><li>NCR Corporation</li><li>Spirit Airlines</li><li>Motorola</li><li>GTL</li><li>Airtel</li></ul>
+</div></section>
 <section id="projects">
   <div class="wrap">
-    <p class="label">01 / Projects</p><h2>Flagship Engineering Projects</h2>
+    <p class="label">Personal projects</p><h2>Flagship Engineering Projects</h2>
 
     <article class="card featured-project" id="local-ai-assistant" aria-labelledby="local-ai-assistant-title">
       <p class="label">Featured working application</p>
@@ -208,9 +213,37 @@
   </div>
 </section>
 
+<section id="key-skills" aria-labelledby="key-skills-title"><div class="wrap">
+<p class="label">Key skills</p><h2 id="key-skills-title">Engineering depth, from firmware to AI</h2>
+<div class="grid two skills-grid"><article class="card"><h3>Programming &amp; concurrency</h3><p>Modern C++ (C++11/14/17/20), Embedded C, Python, multithreading and interprocess communication (IPC).</p></article>
+<article class="card"><h3>Embedded firmware &amp; platforms</h3><p>Bare-metal firmware, RTOS, FreeRTOS, QNX, Embedded Linux (PREEMPT_RT), STM32, ARM Cortex-M, 8051, board bring-up, HAL, I²C, SPI, UART, GPIO and ADC.</p></article>
+<article class="card"><h3>AI-assisted engineering</h3><p>Agentic AI, multi-agent workflows, AI-assisted validation and test automation, Claude Code, Claude Skills, GitHub Copilot, Model Context Protocol (MCP) and retrieval-augmented generation (RAG).</p></article>
+<article class="card"><h3>Technical architecture</h3><p>SOLID principles, design patterns, scalable and modular system design, layered architecture and microservices architecture.</p></article>
+<article class="card"><h3>Technical leadership</h3><p>Team management, stakeholder management, distributed team leadership and defect triage; experience leading teams of 5–15.</p></article>
+<article class="card"><h3>Automotive &amp; telematics</h3><p>ECU middleware, CAN, CAN FD, Automotive Ethernet, DBC signal mapping, UDS, DTC handling, AUTOSAR Classic and Adaptive AUTOSAR concepts.</p></article>
+<article class="card"><h3>Embedded cybersecurity</h3><p>Secure boot, firmware signing and verification, executable signing, TLS encryption and token handling.</p></article>
+<article class="card"><h3>Telecom &amp; networking</h3><p>TCP/IP, socket programming, SIP for automotive eCall, GSM modem integration, AT commands, SMS and data communication, remote BTS site monitoring.</p></article>
+<article class="card"><h3>IoT, cloud &amp; OTA</h3><p>MQTT, HTTPS, Protobuf-based service communication, AWS IoT Core, Azure IoT Hub, device telemetry, FOTA, A/B updates and rollback.</p></article>
+<article class="card"><h3>Testing, quality &amp; functional safety</h3><p>GoogleTest, GoogleMock (gMock), pytest, HIL testing, test automation, MC/DC coverage, ASPICE, ISO 26262 exposure, MISRA C/C++, FMEA and DFMEA.</p></article>
+<article class="card"><h3>Debugging, build &amp; DevOps</h3><p>GDB, Valgrind, AddressSanitizer, SonarQube, Cppcheck, GCC, Git, GitLab CI/CD, Jenkins, Jira, IBM DOORS and PlantUML.</p></article></div>
+</div></section>
+<section id="experience" aria-labelledby="experience-title"><div class="wrap">
+<p class="label">Professional experience</p><h2 id="experience-title">Real projects. Delivered engineering.</h2>
+<p class="section-copy">16+ years across automotive, embedded systems, IoT and telecom, including onsite technical leadership in Ottawa. These projects were delivered through my employers.</p>
+<div class="grid two experience-grid"><article class="card"><h3>NeuQ — AI-Driven Software Test Life Cycle</h3><p class="experience-meta">Neurealm · Associate Technical Manager / Technical Lead &amp; AI Architect · Jun 2026–Present</p><p>Designed an AI-assisted embedded validation framework spanning all eight STLC phases, with an orchestrator, specialist skills, state tracking and human approval gates.</p><ul><li>Validated firmware on STM32F3Discovery, Nucleo-F103RB and TI TDA4VM boards; STM32F3Discovery recorded 120/120 unit tests and 7/8 HIL tests.</li><li>Integrated GitLab CI/CD, Python/pytest HIL automation, MCP tools and RAG over datasheets and defect history.</li></ul></article>
+<article class="card"><h3>Cummins — PCL Unit Test Migration</h3><p class="experience-meta">Wipro · Technical Architect &amp; Delivery Lead</p><p>Built the proof of concept that helped win the project, then led on-time delivery under a fixed-price engagement.</p><ul><li>Migrated approximately 2,287 Modern C++ tests across approximately 290 suites and seven libraries from CxxTest to GoogleTest/gMock.</li><li>Improved coverage from approximately 75% to 95%, using AI-assisted migration and CI/CD quality checks with engineer review.</li></ul></article>
+<article class="card"><h3>Ford — Battery Hazard Notification (BHN)</h3><p class="experience-meta">Wipro · Onsite Technical Lead · Ottawa, Canada</p><p>Designed and built the Modern C++ BHN application on Ford's Enhanced Central Gateway for high-voltage battery safety monitoring.</p><ul><li>Implemented event-driven, multithreaded processing of 100+ CAN signals on QNX and Linux PREEMPT_RT, with cloud alerts through Protobuf and MQTT over TLS.</li><li>Led FMEA/DFMEA and validation with GoogleTest/gMock and Python CAN simulation; received Ford's League Extraordinaire recognition.</li></ul></article>
+<article class="card"><h3>Ford — Provisioning &amp; Configuration Manager (SPCM)</h3><p class="experience-meta">Wipro · Onsite Lead · Ottawa, Canada</p><p>Led ECG development across provisioning, token management, master reset and DTC handling on QNX and Linux PREEMPT_RT.</p><ul><li>Built secure configuration and recovery workflows with QNX message passing, shared memory and POSIX message queues.</li><li>Debugged CAN and Automotive Ethernet issues and resolved 50+ critical and 100+ production defects; contributed to OTA, Phone as a Key, FNOL and SIP-based eCall features.</li></ul></article>
+<article class="card"><h3>Telstra — Smart Pit Lids</h3><p class="experience-meta">Wipro · Senior Developer / Individual Contributor · Australia client</p><p>Developed STM32 / FreeRTOS IoT sensor controllers using I²C, SPI and ADC, with MQTT telemetry to Azure IoT Hub.</p><ul><li>Designed the OTA update architecture for approximately 7.1 million devices, with MQTT over TLS for job control and resumable HTTPS downloads.</li><li>Implemented signature checks, A/B slots, trial boot, health checks and rollback; tested failure recovery using GoogleTest/gMock and Python simulators.</li></ul></article>
+<article class="card"><h3>John Deere — Smart G6 Operator HMI</h3><p class="experience-meta">KPIT Technologies · Technical Leader · Jun 2016–Nov 2018</p><p>Delivered C++ and Qt/QML operator applications for Cotton Picker, Planter and Air-Seeding machine lines on the Smart G6 display over CAN.</p><ul><li>Designed a layered C++ architecture with an Adapter and Model-Presenter-UI structure using Qt signals and slots.</li><li>Developed alerts, DTC pop-ups and machine-statistics views; supported verification with GoogleTest, Python CAN simulation and PlantUML designs.</li></ul></article>
+<article class="card"><h3>NCR Corporation — Automated Check-Processing Kiosk</h3><p class="experience-meta">HCL Technologies · Senior Software Engineer · Aug 2014–May 2016 · Canada client</p><p>Built the ImageMark Transaction Manager in C++ / C# / .NET for high-volume check processing.</p><ul><li>Implemented Proof of Deposit, End-of-Day processing and reconciliation workflows.</li></ul></article>
+<article class="card"><h3>Spirit Airlines — Spirit AMS</h3><p class="experience-meta">Artech · Senior Software Engineer · Mar 2014–Jul 2014 · Canada client</p><p>Built C++ / C# / .NET backend modules with SQL for airport kiosk services.</p></article>
+<article class="card"><h3>Motorola — Moto Droid</h3><p class="experience-meta">L&amp;T Infotech · Software Associate · May 2012–Mar 2013 · USA client</p><p>Integrated and debugged an ASF media parser in Android's libstagefright framework using C/C++ and Linux.</p></article>
+<article class="card"><h3>GTL / Airtel — Telecom Infrastructure Management Systems</h3><p class="experience-meta">PASL · Embedded Firmware &amp; Hardware Engineer · Jul 2008–Dec 2010</p><p>Developed bare-metal Embedded C firmware on 8051 and ARM for remote monitoring of unmanned BTS sites.</p><ul><li>Integrated fuel sensing over I²C, electrical measurements through ADC, GPIO surveillance, and GSM modem communication over UART with AT commands.</li><li>Used timers and a watchdog for unattended operation, improved capacitive fuel sensing, and designed schematics, PCB layouts and BOMs.</li></ul></article></div>
+</div></section>
 <section id="autosar-comparison">
   <div class="wrap">
-    <p class="label">02 / AUTOSAR</p><h2>AUTOSAR Classic vs. Adaptive</h2>
+    <p class="label">AUTOSAR</p><h2>AUTOSAR Classic vs. Adaptive</h2>
     <p class="section-copy">Classic gives microcontroller ECUs a configured execution model for functions that must meet tight deadlines. Adaptive gives higher-performance computers a service-oriented runtime for applications that run as processes and evolve through software deployments.</p>
 
     <div class="stack-comparison" aria-label="Side-by-side AUTOSAR architecture diagrams">
@@ -259,8 +292,8 @@
   </div>
 </section>
 
-<section id="insights"><div class="wrap"><div class="eyebrow">03 / Insights</div><h2>Engineering notes & perspectives</h2><p class="section-copy">Searchable practical primers across embedded systems, automotive, AI, IoT and cybersecurity.</p><input id="search" aria-label="Search technology articles" type="search" placeholder="Search articles: OTA, MQTT, AI..."><div class="filter" id="filters" aria-label="Article categories"></div><div class="grid" id="articles"></div><div id="reader" hidden aria-live="polite"></div></div></section>
-<section id="about"><div class="wrap"><div class="eyebrow">04 / Profile</div><h2>Software Architect Profile</h2><p class="section-copy">With 16+ years in automotive and embedded systems, my work combines dependable embedded engineering with open research in connected mobility, secure systems, intelligent edge devices and AI-assisted development.</p><div class="grid"><div class="card"><div class="label">Embedded</div><h3>Firmware & platforms</h3><p>Modern C++, Embedded C, Linux, QNX, RTOS, concurrency, IPC, hardware interfaces, unit testing and modular design.</p></div><div class="card"><div class="label">Connected mobility</div><h3>Automotive & IoT</h3><p>CAN/CAN-FD, Ethernet, SOA, Protobuf, MQTT, gateways, telematics, provisioning and OTA architectures.</p></div><div class="card"><div class="label">Emerging systems</div><h3>AI & security</h3><p>AI application integration, edge intelligence, automotive cybersecurity and security-conscious connected architecture.</p></div></div></div></section>
+<section id="insights"><div class="wrap"><div class="eyebrow">Engineering insights</div><h2>Engineering notes & perspectives</h2><p class="section-copy">Practical engineering perspectives on RAG, local AI, automotive cybersecurity, embedded systems and connected devices.</p><input id="search" aria-label="Search technology articles" type="search" placeholder="Search articles: RAG, cybersecurity, OTA..."><div class="filter" id="filters" aria-label="Article categories"></div><div class="grid" id="articles"></div><div id="reader" hidden aria-live="polite"></div></div></section>
+<section id="about"><div class="wrap"><div class="eyebrow">Architect profile</div><h2>Software Architect Profile</h2><p class="section-copy">With 16+ years in automotive and embedded systems, my work combines dependable embedded engineering with open research in connected mobility, secure systems, intelligent edge devices and AI-assisted development.</p><div class="grid"><div class="card"><div class="label">Embedded</div><h3>Firmware & platforms</h3><p>Modern C++, Embedded C, Linux, QNX, RTOS, concurrency, IPC, hardware interfaces, unit testing and modular design.</p></div><div class="card"><div class="label">Connected mobility</div><h3>Automotive & IoT</h3><p>CAN/CAN-FD, Ethernet, SOA, Protobuf, MQTT, gateways, telematics, provisioning and OTA architectures.</p></div><div class="card"><div class="label">Emerging systems</div><h3>AI & security</h3><p>AI application integration, edge intelligence, automotive cybersecurity and security-conscious connected architecture.</p></div></div></div></section>
 <dialog id="profile-drawer" aria-labelledby="drawer-title"><form method="dialog"><button class="btn alt">Close</button></form><h2 id="drawer-title">Software Architect Profile</h2><p>16+ years in automotive and embedded systems.</p><p>Embedded C and modern C++, firmware, Linux and QNX, AUTOSAR, connected vehicles, IoT and AI-assisted engineering.</p><h3>AI course certificates</h3><ul class="grid certificate-list">
       <li class="card">
         <h3>AI Fluency: Framework &amp; Foundations</h3>
@@ -297,7 +330,7 @@
     </ul></dialog>
 <section id="contact" aria-labelledby="contact-title">
   <div class="wrap">
-    <div class="eyebrow">05 / Contact</div>
+    <div class="eyebrow">Contact</div>
     <h2 id="contact-title" tabindex="-1">Let’s connect</h2>
     <p class="section-copy">Ask about an engineering project, share an idea, or propose a collaboration.</p>
     <form class="card contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="post">
@@ -333,7 +366,7 @@
 </main><footer><aside class="wrap site-purpose" aria-labelledby="site-purpose-title">
   <div class="purpose-note">
     <h2 id="site-purpose-title">Learning and Collaboration</h2>
-    <p>I created this website for learning, study, and collaboration. Every project reflects my own ideas and engineering experience. This website and its projects are for non-commercial use only. Commercial use and commercial training are excluded.</p>
+    <p>I created this website for learning, study, and collaboration. Personal projects reflect my own ideas and engineering experience and are for non-commercial use only; commercial use and commercial training are excluded. Professional project summaries describe work delivered through my employers for their clients and do not grant rights to client or employer materials.</p>
     <p>Have a creative idea or an improvement? <a href="#contact">Share it through the contact form.</a></p>
   </div>
 </aside>
