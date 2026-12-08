@@ -2,7 +2,7 @@
 
 Personal engineering projects by Yatish Shah for learning, study, and collaboration. The catalog covers embedded software, automotive systems, applied AI, and engineering tools.
 
-> **Interested in source code, architecture diagrams, or detailed designs?** [Contact Yatish Shah through a project inquiry](https://github.com/yatishs2785/embedded-intelligence/issues/new?template=project-inquiry.yml). Mention the project and what you’d like to review. Access requests are handled individually.
+> **Interested in source code, architecture diagrams, or detailed designs?** [Contact Yatish Shah through a project inquiry](https://yatishs2785.github.io/embedded-intelligence/contact.html). Mention the project and what you’d like to review. Access requests are handled individually.
 
 ## Automotive and applied AI
 
