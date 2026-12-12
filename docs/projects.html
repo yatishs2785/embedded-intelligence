@@ -156,6 +156,16 @@
     </details><div class="project-actions"><details><summary>View Architecture</summary><svg class="flow-svg" viewbox="0 0 360 266" role="img" aria-label="FleetSentinel high-level overview: STM32 sensor node — I²C and SPI; Firmware monitoring — Filter readings and raise alerts; Fleet transport — MQTT over TLS; Simulated IoT hub — Service alerts and signed updates"><rect x="2" y="2" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="23">STM32 sensor node</text><text x="15" y="42" class="flow-detail">I²C and SPI</text><path d="M180 53v13m-4 -4 4 4 4 -4"></path><rect x="2" y="72" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="93">Firmware monitoring</text><text x="15" y="112" class="flow-detail">Filter readings and raise alerts</text><path d="M180 123v13m-4 -4 4 4 4 -4"></path><rect x="2" y="142" width="356" height="50" rx="8" class="step-0"></rect><text x="15" y="163">Fleet transport</text><text x="15" y="182" class="flow-detail">MQTT over TLS</text><path d="M180 193v13m-4 -4 4 4 4 -4"></path><rect x="2" y="212" width="356" height="50" rx="8" class="step-1"></rect><text x="15" y="233">Simulated IoT hub</text><text x="15" y="252" class="flow-detail">Service alerts and signed updates</text></svg></details><a class="btn alt" href="contact.html?project=FleetSentinel" data-access-project="FleetSentinel">Request Source Access</a></div>
 </article>
 
+    <article class="card featured-project" id="vitalflow" aria-labelledby="vitalflow-title">
+      <p class="label">Embedded C++ · Medical telemetry simulation</p>
+      <div class="feature-heading"><div><h3 id="vitalflow-title">VitalFlow</h3>
+      <p class="feature-subtitle">What happens when a sensor sends data faster than a monitor can process it?</p></div></div>
+      <p>VitalFlow generates simulated heart rate and SpO₂ readings every 10 ms while processing each packet takes 40 ms. A four-slot queue makes the trade-off visible. The producer can wait for space, reject the newest reading or replace the oldest queued reading.</p>
+      <ul class="project-stack" aria-label="Project technologies"><li class="chip">C++17</li><li class="chip">Multithreading</li><li class="chip">Circular buffer</li><li class="chip">Backpressure</li><li class="chip">Observer pattern</li></ul>
+      <details class="project-detail"><summary>Explore the engineering</summary><p>The processing thread checks each retained reading for invalid data, low oxygen or high heart rate. An audit client records each generated alert in the console. The main thread groups up to four alerts into one simulated display refresh. Separate counters show where sensor packets or display updates were lost.</p><p>This educational simulation uses synthetic data and has no clinical use.</p></details>
+      <div class="project-actions"><a class="btn alt" href="contact.html?project=VitalFlow" data-access-project="VitalFlow">Request Source Access</a></div>
+    </article>
+
     <article class="card featured-project" id="deetya-core" aria-labelledby="deetya-core-title">
       <p class="label">C++20 &amp; Python programming</p>
       <div class="feature-heading"><div><h3 id="deetya-core-title">Deetya Core</h3>
